@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>ComeTripWithMe · Creator Tour Operator (Luxury · Mid-Tier · Budget)</title>
-    <meta name="description" content="Creator-led curated travel itineraries across Luxury, Mid-Tier, and Budget segments. Direct flights, Volvo sleeper buses, express trains, 5-star resorts, boutique hotels, and social hostels.">
+    <title>ComeTripWithMe · Handcrafted Tour Operator (Luxury · Mid-Tier · Budget)</title>
+    <meta name="description" content="Handcrafted curated travel itineraries across Luxury, Mid-Tier, and Budget segments. Direct flights, Volvo sleeper buses, express trains, 5-star resorts, boutique hotels, and social hostels.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
@@ -2300,12 +2300,14 @@
         <button class="control-btn live-pass-btn" id="btnLivePass" onclick="openActiveBoardingPassModal()" style="display:none;">
             <i class="fa-solid fa-ticket"></i> Pass & QR
         </button>
-        <a href="/platform" target="_blank" class="control-btn" style="border-color:var(--accent-purple); color:#C084FC; text-decoration:none;">
-            <i class="fa-solid fa-cloud"></i> Cloud Platform
-        </a>
-        <button class="control-btn admin-toggle" id="btnCmsTrigger" onclick="toggleCmsDrawer()">
-            <i class="fa-solid fa-sliders"></i> Master Controller
-        </button>
+        <div style="display:flex; gap:6px; align-items:center; opacity:0.65; margin-left:4px; border-left:1px solid var(--glass-border); padding-left:8px;" title="Internal Operator & Preview Controls">
+            <a href="/platform" target="_blank" class="control-btn" style="border-color:var(--accent-purple); color:#C084FC; text-decoration:none; font-size:10px; padding:4px 10px;">
+                <i class="fa-solid fa-cloud"></i> Ops Console
+            </a>
+            <button class="control-btn admin-toggle" id="btnCmsTrigger" onclick="toggleCmsDrawer()" style="font-size:10px; padding:4px 10px;">
+                <i class="fa-solid fa-sliders"></i> Dev CMS
+            </button>
+        </div>
     </div>
 
     <!-- Main Viewport Wrapper -->
@@ -2329,7 +2331,7 @@
                     <div class="brand-badge-icon">✦</div>
                     <div class="brand-text-col">
                         <span class="brand-title" id="appBrandTitle">COMETRIPWITHME</span>
-                        <span class="brand-subtitle" id="appBrandSubtitle">India's 1st Creator Tour Operator</span>
+                        <span class="brand-subtitle" id="appBrandSubtitle">India's 1st Multi-Tier Tour Operator</span>
                     </div>
                 </div>
                 <div class="header-action-row">
@@ -2372,7 +2374,7 @@
                     <div class="hero-banner-card">
                         <div class="hero-banner-content">
                             <span class="gold-badge" id="heroOriginTag">✦ LUXURY · MID-TIER · BUDGET SEGMENTS · MULTI-CITY</span>
-                            <h1 class="hero-title">Creator Travel Across Luxury, Mid-Tier & Budget Segments</h1>
+                            <h1 class="hero-title">Curated Travel Across Luxury, Mid-Tier & Budget Segments</h1>
                             <p class="hero-desc">Choose between 5-Star Resorts + Innova Cabs (Luxury), Boutique Hotels + Flights (Mid-Tier), or Social Hostels + Sleeper Coaches (Budget).</p>
                             <div style="display:flex; gap:10px; flex-wrap:wrap;">
                                 <!-- Shown only after user logs in -->
@@ -2395,7 +2397,7 @@
                         <div>
                             <span class="gold-badge" style="margin-bottom:6px;"><i class="fa-solid fa-star" style="color:var(--gold-primary);"></i> 4.9+ HIGHEST RATED EXPERIENCES</span>
                             <h2 class="section-title"><span class="sparkle">✦</span> Top Rated Packages & Trips</h2>
-                            <p class="section-subtitle">Ranked #1 by traveler community reviews, verified creator food trails & seamless transfers</p>
+                            <p class="section-subtitle">Ranked #1 by traveler community reviews, verified local food trails & seamless transfers</p>
                         </div>
                     </div>
 
@@ -2587,7 +2589,7 @@
                             </div>
                             <div>
                                 <label class="route-step-label"><i class="fa-solid fa-calendar-day" style="color:var(--gold-primary);"></i> Travel Date</label>
-                                <input type="text" class="match-input-text" id="homeRouteDateInput" placeholder="e.g. Next Weekend / Nov 28" oninput="calculateHomeRouteEstimate()">
+                                <input type="date" class="match-input-text" id="homeRouteDateInput" onchange="calculateHomeRouteEstimate()">
                             </div>
                         </div>
 
@@ -2652,7 +2654,7 @@
                     <!-- Trips Grid -->
                     <div class="section-title-wrap">
                         <div>
-                            <h2 class="section-title"><span class="sparkle">✦</span> Curated Creator Itineraries</h2>
+                            <h2 class="section-title"><span class="sparkle">✦</span> Curated Travel Itineraries</h2>
                             <p class="section-subtitle">Toggle tiers on each card to compare price, stays & transit</p>
                         </div>
                     </div>
@@ -2712,7 +2714,7 @@
                     <!-- Footer -->
                     <div class="app-footer-box">
                         <div class="footer-brand" id="footerBrandName">COMETRIPWITHME</div>
-                        <p style="font-size:12px; color:var(--text-secondary); line-height:1.5;">India's first creator-led tour operator. Verified routes across Luxury, Mid-Tier and Budget classes. Based in Bengaluru, Delhi & Mumbai ☕.</p>
+                        <p style="font-size:12px; color:var(--text-secondary); line-height:1.5;">India's first multi-tier tour operator. Verified routes across Luxury, Mid-Tier and Budget classes. Based in Bengaluru, Delhi & Mumbai ☕.</p>
                         
                         <div style="background:var(--bg-card); border:1px solid var(--glass-border); border-radius:var(--radius-md); padding:12px; margin:14px 0;">
                             <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:8px;">
@@ -2728,7 +2730,7 @@
                         <div class="footer-social-chips">
                             <span class="gold-badge" onclick="openWhatsAppInquiry()" style="cursor:pointer;"><i class="fa-brands fa-whatsapp"></i> 24/7 WhatsApp Concierge</span>
                             <span class="gold-badge" onclick="openYouTubeChannel()" style="cursor:pointer;">▶ Travel Guides</span>
-                            <span class="gold-badge" style="cursor:default;">✦ Verified Creator Network</span>
+                            <span class="gold-badge" style="cursor:default;">✦ Verified Host & Fleet Network</span>
                         </div>
                         <p style="font-size:10px; color:var(--text-tertiary);">© 2025 ComeTripWithMe · Handcrafted in Bengaluru</p>
                     </div>
@@ -2811,9 +2813,9 @@
                         </div>
                     </div>
 
-                    <!-- Creator Secret Tip Banner -->
+                    <!-- Insider Secret Tip Banner -->
                     <div class="insider-tip-box" id="guideCreatorSecretTip" style="font-size:12px; padding:10px 14px; margin-bottom:18px;">
-                        <strong>✦ Creator Secret Tip:</strong> Park at Chapora jetty instead of the main hill. Saves 20 mins hike and zero parking scams.
+                        <strong>✦ Insider Secret Tip:</strong> Park at Chapora jetty instead of the main hill. Saves 20 mins hike and zero parking scams.
                     </div>
 
                     <!-- Detailed Schedule Stops Timeline -->
@@ -2836,12 +2838,12 @@
 
                 </section>
 
-                <!-- ================= TAB 3: CREATOR HUB ================= -->
+                <!-- ================= TAB 3: PROOF HUB ================= -->
                 <section class="screen-view" id="screen-hub">
                     <div class="section-title-wrap">
                         <div>
                             <span class="gold-badge" style="margin-bottom:6px;">✦ REAL PROOF · ZERO CGI</span>
-                            <h2 class="section-title">Creator Video Proofs</h2>
+                            <h2 class="section-title">Travel Video Proofs</h2>
                             <p class="section-subtitle">Watch the actual routes before you book</p>
                         </div>
                     </div>
@@ -2873,7 +2875,7 @@
                 <section class="screen-view" id="screen-planner">
                     <div class="section-title-wrap">
                         <div>
-                            <span class="gold-badge" style="margin-bottom:6px;">✦ CUSTOM CREATOR ITINERARY</span>
+                            <span class="gold-badge" style="margin-bottom:6px;">✦ CUSTOM TRAVEL ITINERARY</span>
                             <h2 class="section-title">Trip Planner & Builder</h2>
                             <p class="section-subtitle">Choose departure city, travel segment & get a custom itinerary on WhatsApp</p>
                         </div>
@@ -2991,7 +2993,7 @@
                         <div>
                             <span class="gold-badge" style="margin-bottom:6px;">✦ YOUR SAVED HUB</span>
                             <h2 class="section-title">Saved Trips & Packing</h2>
-                            <p class="section-subtitle">Wishlisted creator routes and live trip packing checklist</p>
+                            <p class="section-subtitle">Wishlisted travel routes and live trip packing checklist</p>
                         </div>
                     </div>
 
@@ -3198,7 +3200,7 @@
             </div>
             <div class="match-field-group">
                 <label class="match-field-label">Brand Subtitle</label>
-                <input type="text" class="match-input-text" id="cmsBrandSubtitle" value="India's 1st Creator Tour Operator">
+                <input type="text" class="match-input-text" id="cmsBrandSubtitle" value="India's 1st Multi-Tier Tour Operator">
             </div>
             <div class="match-field-group">
                 <label class="match-field-label">WhatsApp Contact Number</label>
@@ -3554,7 +3556,7 @@
 const FACTORY_DATA = {
     branding: {
         title: "COMETRIPWITHME",
-        subtitle: "India's 1st Creator Tour Operator",
+        subtitle: "India's 1st Multi-Tier Tour Operator",
         whatsapp: "919742311023",
         phone: "+91 97423 11023",
         email: "bengalurufoodss@gmail.com",
@@ -3663,7 +3665,7 @@ const FACTORY_DATA = {
                     pnrPrefix: "CTWM-MID-GOA"
                 },
                 "luxury": {
-                    tierName: "🌟 Luxury Creator Escape",
+                    tierName: "🌟 Luxury Signature Escape",
                     price: "₹18,999",
                     budgetValue: 18999,
                     transportType: "✈️ Premium Flight + 🚖 Innova Crysta Chauffeur",
@@ -3779,7 +3781,7 @@ const FACTORY_DATA = {
                     pnrPrefix: "CTWM-MID-THAI"
                 },
                 "luxury": {
-                    tierName: "🌟 Luxury Creator Escape",
+                    tierName: "🌟 Luxury Signature Escape",
                     price: "₹1,48,000",
                     budgetValue: 148000,
                     transportType: "✈️ Premium Business Flight + 🛥️ Private Yacht",
@@ -3883,7 +3885,7 @@ const FACTORY_DATA = {
                     pnrPrefix: "CTWM-MID-HIM"
                 },
                 "luxury": {
-                    tierName: "🌟 Luxury Creator Escape",
+                    tierName: "🌟 Luxury Signature Escape",
                     price: "₹1,39,000",
                     budgetValue: 139000,
                     transportType: "✈️ Direct Flight to Bhuntar (KUU) + 🚖 4x4 Scorpio",
@@ -3987,7 +3989,7 @@ const FACTORY_DATA = {
                     pnrPrefix: "CTWM-MID-GOK"
                 },
                 "luxury": {
-                    tierName: "🌟 Luxury Creator Escape",
+                    tierName: "🌟 Luxury Signature Escape",
                     price: "₹16,499",
                     budgetValue: 16499,
                     transportType: "✈️ Flight + 🚖 Innova Crysta Chauffeur",
@@ -4086,7 +4088,7 @@ const FACTORY_DATA = {
                     pnrPrefix: "CTWM-MID-PON"
                 },
                 "luxury": {
-                    tierName: "🌟 Luxury Creator Escape",
+                    tierName: "🌟 Luxury Signature Escape",
                     price: "₹14,999",
                     budgetValue: 14999,
                     transportType: "✈️ Flight + 🚖 Mercedes / Innova Chauffeur",
@@ -4185,7 +4187,7 @@ const FACTORY_DATA = {
                     pnrPrefix: "CTWM-MID-MAL"
                 },
                 "luxury": {
-                    tierName: "🌟 Luxury Creator Escape",
+                    tierName: "🌟 Luxury Signature Escape",
                     price: "₹1,29,000",
                     budgetValue: 129000,
                     transportType: "✈️ Business Class Flight + 🚖 Luxury Vellfire MPV",
@@ -4284,7 +4286,7 @@ const FACTORY_DATA = {
                     pnrPrefix: "CTWM-MID-KRB"
                 },
                 "luxury": {
-                    tierName: "🌟 Luxury Creator Escape",
+                    tierName: "🌟 Luxury Signature Escape",
                     price: "₹54,999",
                     budgetValue: 54999,
                     transportType: "✈️ Premium Business Flight + 🛥️ Private Yacht",
@@ -4328,6 +4330,109 @@ const FACTORY_DATA = {
                             approxCostForTwo: "700 THB for two",
                             reelUrl: "https://www.instagram.com/beyondbengalurufoods/",
                             reelThumbnailUrl: "https://images.unsplash.com/photo-1535400255456-984241443b29?w=600&q=80"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            id: "meghalaya",
+            name: "Meghalaya & Living Root Bridges",
+            headline: "Cloud forests, crystal Dawki rivers & living double-decker bridges.",
+            description: "5 days across Shillong, Sohra (Cherrapunji), Dawki's glass river, and Nongriat's ancient Khasi living root bridges.",
+            vibe: "ADVENTURE",
+            duration: "5D · 4N",
+            imageUrl: "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800&q=80",
+            heroTags: ["GAU / SHL Gateway", "Dawki Glass River", "Root Bridges", "Laitlum Canyon"],
+            creatorNote: "Start the Nongriat steps at 6:30 AM before mist rises so you have the double-decker pools to yourself.",
+
+            airportInfo: {
+                primaryCode: "GAU",
+                primaryName: "Guwahati Lokpriya Gopinath Airport",
+                alternateCode: "SHL",
+                alternateName: "Shillong Umroi Airport"
+            },
+
+            tiers: {
+                "budget": {
+                    tierName: "🎒 Budget Backpacker",
+                    price: "₹9,999",
+                    budgetValue: 9999,
+                    transportType: "✈️ Economy Flight + 🚐 Shared Sumo",
+                    transportDetails: "Guwahati Airport Transfer + Shared Mountain Sumo",
+                    departureHub: "Guwahati ISBT / Paltan Bazaar",
+                    arrivalStation: "Shillong Police Bazaar",
+                    transferMode: "Shared Sumo & Local Hiking Transfers",
+                    stayName: "The Mud House & Shillong Backpacker Hostel",
+                    stayType: "Boutique Khasi Hostel Dorm",
+                    stayAddress: "Laitumkhrah, Shillong",
+                    inclusions: ["Hostel Stay + Breakfasts", "Dawki & Mawlynnong Transfer", "Nongriat Guide Pass", "Campfire Evening"],
+                    pnrPrefix: "CTWM-BUD-MLG"
+                },
+                "mid": {
+                    tierName: "✨ Mid-Tier Best Value",
+                    price: "₹19,999",
+                    budgetValue: 19999,
+                    transportType: "✈️ Direct Flight + 🚖 Private Ertiga SUV",
+                    transportDetails: "Direct Flight to GAU + Dedicated Hill Ertiga with Khasi Driver",
+                    departureHub: "BLR / DEL / BOM Main Terminal",
+                    arrivalStation: "Guwahati (GAU) Arrivals Gate",
+                    transferMode: "Private AC Hill Ertiga across Shillong-Sohra-Dawki",
+                    stayName: "Polo Orchid Resort & Pine Hill Boutique Cottage",
+                    stayType: "4-Star Cliffside Canyon Resort",
+                    stayAddress: "Mawsmai Road, Cherrapunji",
+                    inclusions: ["Cliffside Canyon Suite", "Private Hill SUV + Fuel", "Dawki Transparent Boat Ride", "Khasi Cuisine Tasting"],
+                    pnrPrefix: "CTWM-MID-MLG"
+                },
+                "luxury": {
+                    tierName: "🌟 Luxury Signature Escape",
+                    price: "₹38,999",
+                    budgetValue: 38999,
+                    transportType: "✈️ Priority Flight + 🚙 Toyota Innova 4x4",
+                    transportDetails: "Priority Direct Flight + Dedicated Innova Crysta Chauffeur",
+                    departureHub: "VIP Airport Lounge",
+                    arrivalStation: "GAU VIP Concierge",
+                    transferMode: "Dedicated Toyota Innova Crysta + Private Canyon Guide",
+                    stayName: "Ri Kynjai Serenity by the Lake",
+                    stayType: "5-Star Khasi Heritage Lakefront Villa",
+                    stayAddress: "Umiam Lake, Barapani, Meghalaya",
+                    inclusions: ["5-Star Lakefront Cottage", "Dedicated Innova Chauffeur", "Private Dawn Dawki Boat", "Gourmet Highland Dining"],
+                    pnrPrefix: "CTWM-LUX-MLG"
+                }
+            },
+
+            days: [
+                {
+                    dayNumber: 1,
+                    title: "Umiam Lake & Laitlum Canyon Sunset",
+                    summary: "Drive through pine-lined Khasi hills, stop at Umiam Lake viewpoints, and catch sunset over Laitlum Canyon.",
+                    creatorSecretTip: "Try smoked Jadoh rice and bamboo shoot chutney at Laitumkhrah's local cafes before 7 PM.",
+                    stops: [
+                        {
+                            id: "mlg_d1_s1",
+                            name: "Laitlum Grand Canyon",
+                            timing: "04:30 PM",
+                            interStopTransit: "🚖 45 mins scenic pine ridge drive from Shillong",
+                            category: "Canyon Viewpoint",
+                            description: "Sweeping emerald valleys and terraced misty cliffs overlooking East Khasi Hills.",
+                            insiderTip: "Walk 150m left of the main parking viewpoint for unobstructed canyon vistas.",
+                            photoUrl: "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=600&q=80",
+                            lat: 25.4480,
+                            lng: 91.9080,
+                            audioStory: {
+                                title: "Laitlum: End of the Hills",
+                                scriptText: "Laitlum literally translates to 'End of Hills' in Khasi. As clouds roll through the gorge below your feet, watch the village trail winding 3,000 feet down to Rasong."
+                            }
+                        }
+                    ],
+                    foodSpots: [
+                        {
+                            name: "Trattoria & Khasi Kitchen, Police Bazaar",
+                            specialty: "Authentic Khasi Jadoh & Dohneiiong",
+                            mustTryDish: "Smoked Pork with Black Sesame Gravy & Red Rice",
+                            approxCostForTwo: "₹650 for two",
+                            reelUrl: "https://www.instagram.com/beyondbengalurufoods/",
+                            reelThumbnailUrl: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80"
                         }
                     ]
                 }
@@ -4419,7 +4524,7 @@ const FACTORY_DATA = {
             city: "Delhi",
             tripTag: "🎒 Budget Tier · Gokarna Beach Trail",
             rating: 5,
-            reviewQuote: "Took the budget tier with sleeper coach and Zostel cliff dorm for ₹3,499. Met insane creators on the cliff trail. Real proof, no tourist traps."
+            reviewQuote: "Took the budget tier with sleeper coach and Zostel cliff dorm for ₹3,499. Met amazing travelers on the cliff trail. Real proof, no tourist traps."
         },
         {
             id: "r3",
@@ -4444,7 +4549,8 @@ const FACTORY_DATA = {
 // State Manager
 class AppStore {
     constructor() {
-        const saved = localStorage.getItem('cometrip_store_data_v4');
+        localStorage.removeItem('cometrip_store_data_v4');
+        const saved = localStorage.getItem('cometrip_store_data_v5');
         if (saved) {
             try {
                 this.data = JSON.parse(saved);
@@ -4477,7 +4583,7 @@ class AppStore {
     }
 
     save() {
-        localStorage.setItem('cometrip_store_data_v4', JSON.stringify(this.data));
+        localStorage.setItem('cometrip_store_data_v5', JSON.stringify(this.data));
     }
 
     getTrip(id) {
@@ -4538,6 +4644,18 @@ function setGlobalOriginCity(originCode) {
     plannerRadios.forEach(r => {
         if (r.value.includes(originCode)) r.checked = true;
     });
+
+    // Sync Custom Route Builder origin pills
+    const routeOriginPills = document.getElementById('homeRouteOriginPills');
+    if (routeOriginPills) {
+        routeOriginPills.querySelectorAll('.route-pill-btn').forEach(btn => {
+            btn.classList.toggle('active', btn.textContent.trim().startsWith(originCode));
+        });
+        if (typeof homeRouteState !== 'undefined') {
+            homeRouteState.origin = originCode;
+            calculateHomeRouteEstimate();
+        }
+    }
 
     renderExploreTrips();
     runSmartMatch();
@@ -4671,8 +4789,9 @@ function renderExploreTrips() {
 
                     <!-- Dynamic Tier Logistics Summary Box -->
                     <div style="background:rgba(15, 25, 45, 0.6); border:1px solid var(--glass-border); border-radius:var(--radius-md); padding:8px 10px; margin-bottom:10px; font-size:11px;">
-                        <div style="color:var(--gold-light); font-weight:700; margin-bottom:2px;">
-                            ${tier.transportType}
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px; gap:6px;">
+                            <span style="color:var(--gold-light); font-weight:700;">${tier.transportType}</span>
+                            <span style="color:#38BDF8; font-size:9px; font-weight:700;">${store.selectedOrigin} ➔ ${ap ? ap.primaryCode : 'DEST'}</span>
                         </div>
                         <div style="color:var(--text-secondary); font-size:10px;">
                             🏨 <strong>Stay:</strong> ${tier.stayName}
@@ -4817,6 +4936,13 @@ function calculateHomeRouteEstimate() {
     }
 }
 
+function getDefaultUpcomingFriday() {
+    const d = new Date();
+    const daysUntilFriday = (5 - d.getDay() + 7) % 7 || 7;
+    d.setDate(d.getDate() + daysUntilFriday);
+    return d.toISOString().split('T')[0];
+}
+
 function bookCustomHomeRoute() {
     if (!store.currentUser) {
         showToast('🔒 Please sign in first to customize and book your route.');
@@ -4829,10 +4955,18 @@ function bookCustomHomeRoute() {
     else if (homeRouteState.destination.includes('Himachal')) tripId = 'himachal';
     else if (homeRouteState.destination.includes('Gokarna')) tripId = 'gokarna';
     else if (homeRouteState.destination.includes('Pondicherry')) tripId = 'pondicherry';
+    else if (homeRouteState.destination.includes('Meghalaya')) tripId = 'meghalaya';
 
+    const dateInput = document.getElementById('homeRouteDateInput');
+    const chosenDate = (dateInput && dateInput.value) ? dateInput.value : getDefaultUpcomingFriday();
+
+    store.selectedOrigin = homeRouteState.origin;
+    store.setTripTier(tripId, homeRouteState.tier);
     activeBookingTripState.tripId = tripId;
     activeBookingTripState.tierKey = homeRouteState.tier;
-    store.selectedOrigin = homeRouteState.origin;
+    activeBookingTripState.travelersCount = Math.max(1, Math.min(8, parseInt(homeRouteState.squad, 10) || 2));
+    activeBookingTripState.travelDate = chosenDate;
+    activeBookingTripState.customPreferences = [...(homeRouteState.preferences || [])];
 
     openPreBookingItineraryModal(tripId);
 }
@@ -4842,13 +4976,15 @@ function inquireCustomRouteWhatsApp() {
     const dest = homeRouteState.destination || 'Custom Route';
     const tier = (homeRouteState.tier || 'mid').toUpperCase();
     const squad = homeRouteState.squad || 2;
-    const date = homeRouteState.date || 'Upcoming';
+    const dateInput = document.getElementById('homeRouteDateInput');
+    const date = (dateInput && dateInput.value) ? dateInput.value : (homeRouteState.date || 'Upcoming');
     const prefs = (homeRouteState.preferences || []).join(', ') || 'Custom highlights';
     const traveler = store.currentUser ? store.currentUser.display_name : 'Traveler';
 
-    const text = encodeURIComponent(`Hi ComeTripWithMe Designers! I'm ${traveler}. I want to customize a travel route:\n- From: ${org}\n- To: ${dest}\n- Travel Tier: ${tier}\n- Squad: ${squad} people\n- Travel Date: ${date}\n- Preferences: ${prefs}\nCould you share an exclusive quote and driver/stay breakdown?`);
+    const text = encodeURIComponent(`Hi ComeTripWithMe Team! I'm ${traveler}. I want to customize a travel route:\n- From: ${org}\n- To: ${dest}\n- Travel Tier: ${tier}\n- Squad: ${squad} people\n- Travel Date: ${date}\n- Preferences: ${prefs}\nCould you share an exclusive quote and driver/stay breakdown?`);
 
-    window.open(`https://wa.me/919999999999?text=${text}`, '_blank');
+    const waPhone = (store.data.branding && store.data.branding.whatsapp) ? store.data.branding.whatsapp.replace(/[^0-9]/g, '') : '919742311023';
+    window.open(`https://wa.me/${waPhone}?text=${text}`, '_blank');
 }
 
 // Smart Match Engine
@@ -4872,7 +5008,7 @@ function runSmartMatch() {
         recTitle = `✨ Mid-Tier Best Value — From ₹16,999 - ₹24,999 (${orgData.code})`;
         recSub = `Direct Flight + AC Cab transfer + Curated Boutique Hotel + Cafe breakfasts & audio guide.`;
     } else if (tier === 'luxury') {
-        recTitle = `🌟 Luxury Creator Escape — From ₹39,999 - ₹54,999+ (${orgData.code})`;
+        recTitle = `🌟 Luxury Signature Escape — From ₹39,999 - ₹54,999+ (${orgData.code})`;
         recSub = `Premium Direct Flight + Dedicated Innova Crysta Chauffeur + 5-Star Oceanfront Villa + VIP Sunset tables.`;
     }
 
@@ -4978,9 +5114,9 @@ function openTripDetailModal(tripId) {
             </div>
         </div>
 
-        <!-- Creator Note -->
+        <!-- Insider Field Note -->
         <div class="insider-tip-box" style="margin-bottom:18px;">
-            <strong>✦ Creator Field Note:</strong> ${trip.creatorNote}
+            <strong>✦ Insider Field Note:</strong> ${trip.creatorNote}
         </div>
 
         <!-- Day-by-Day Breakdown -->
@@ -5028,51 +5164,79 @@ function openTripDetailModal(tripId) {
     `;
 
     document.getElementById('modalStartGuideBtn').onclick = () => {
-        closeModal('tripDetailModal');
-        bookTripAndActivateLivePass(trip.id);
+        startTripBookingFlow(trip.id);
     };
 
     openModal('tripDetailModal');
 }
 
-// REAL-TIME DIGITAL BOARDING PASS WITH 3 TIERS
-function bookTripAndActivateLivePass(tripId) {
-    const trip = store.getTrip(tripId);
-    const tierKey = store.getTripTier(trip.id);
-    const tier = trip.tiers[tierKey] || trip.tiers['mid'];
-
-    store.data.userBooking.bookedTripId = trip.id;
-    store.data.userBooking.selectedTier = tierKey;
-    store.data.userBooking.departureOrigin = store.selectedOrigin;
-    store.data.userBooking.bookingId = `CTWM-${tierKey.toUpperCase()}-${store.selectedOrigin}-${Math.floor(1000 + Math.random() * 9000)}`;
-    store.save();
-    
-    closeModal('tripDetailModal');
-    showToast(`🎉 ${tier.tierName} Booked from ${store.selectedOrigin}! Live Boarding Pass Generated ✦`);
-    openActiveBoardingPassModal();
-}
-
-function openActiveBoardingPassModal(bookingRef = null) {
+// Unified digital boarding pass hydrated from real backend booking state
+async function openActiveBoardingPassModal(bookingRef = null) {
     if (!store.currentUser) {
         showToast("Please sign in to view your live booking pass.");
         openAuthModal('login');
         return;
     }
 
-    const b = store.data.userBooking;
-    if (store.currentUser && store.currentUser.display_name) {
-        b.passengerName = store.currentUser.display_name;
-    }
-    if (bookingRef) {
-        b.bookingId = bookingRef;
-    }
-    const trip = store.getTrip(b.bookedTripId || 'goa');
-    const tierKey = b.selectedTier || 'mid';
-    const tier = trip.tiers[tierKey] || trip.tiers['mid'];
-    const org = store.selectedOrigin || b.departureOrigin || 'BLR';
-
-    document.getElementById('passModalTripName').textContent = trip.name;
     const body = document.getElementById('passModalBody');
+    document.getElementById('passModalTripName').textContent = 'Digital Boarding Pass';
+    body.innerHTML = `
+        <div style="text-align:center; padding:30px 0;">
+            <i class="fa-solid fa-spinner fa-spin" style="font-size:24px; color:var(--gold-primary);"></i>
+            <p style="font-size:12px; color:var(--text-muted); margin-top:8px;">Loading verified pass...</p>
+        </div>
+    `;
+    openModal('boardingPassModal');
+
+    let matchedBooking = null;
+    try {
+        const res = await fetch(`${API_BASE}/auth/me?user_id=${store.currentUser.id}`);
+        const data = await res.json();
+        const bookings = data.bookings || [];
+        if (bookingRef) {
+            matchedBooking = bookings.find(b => b.booking_reference === bookingRef);
+        }
+        if (!matchedBooking) {
+            matchedBooking = bookings.find(b => b.status === 'CONFIRMED') || bookings[0] || null;
+        }
+    } catch(e) {
+        matchedBooking = currentBookingData || null;
+    }
+
+    if (!matchedBooking && currentBookingData && currentBookingData.booking_reference) {
+        matchedBooking = currentBookingData;
+    }
+
+    if (!matchedBooking) {
+        body.innerHTML = `
+            <div style="text-align:center; padding:36px 18px;">
+                <div style="width:60px; height:60px; border-radius:50%; background:rgba(232,201,122,0.12); border:1px solid rgba(232,201,122,0.3); display:flex; align-items:center; justify-content:center; margin:0 auto 14px; font-size:24px; color:var(--gold-primary);">
+                    <i class="fa-solid fa-ticket"></i>
+                </div>
+                <h3 style="font-family:var(--font-heading); font-size:18px; font-weight:800; color:#fff; margin-bottom:8px;">No Active Pass Issued Yet</h3>
+                <p style="font-size:12px; color:var(--text-secondary); line-height:1.5; max-width:340px; margin:0 auto 18px;">
+                    Your official digital boarding pass, stay voucher, and chauffeur PINs unlock as soon as you book a trip.
+                </p>
+                <button class="gold-btn" onclick="closeModal('boardingPassModal'); switchTab('explore');">
+                    <i class="fa-solid fa-compass"></i> Explore Trips
+                </button>
+            </div>
+        `;
+        return;
+    }
+
+    const trip = store.getTrip(matchedBooking.trip_id || 'goa');
+    const rawTier = (matchedBooking.tier || 'MID').toLowerCase();
+    const tierKey = rawTier.includes('lux') ? 'luxury' : (rawTier.includes('bud') ? 'budget' : 'mid');
+    const tier = trip.tiers[tierKey] || trip.tiers['mid'];
+    const org = (matchedBooking.departure_city || store.selectedOrigin || 'BLR').split(' ')[0];
+    const passengerName = store.currentUser.display_name || 'Traveler';
+    const ref = matchedBooking.booking_reference;
+    const travelDate = matchedBooking.travel_date || 'Upcoming';
+    const travelersCount = matchedBooking.travelers_count || 1;
+    const statusLabel = matchedBooking.status === 'CONFIRMED' ? '● CONFIRMED & ACTIVE' : '● PAYMENT PENDING';
+
+    document.getElementById('passModalTripName').textContent = `${trip.name} · Digital Pass`;
 
     body.innerHTML = `
         <div class="boarding-pass-card">
@@ -5082,8 +5246,8 @@ function openActiveBoardingPassModal(bookingRef = null) {
                     <h3 style="font-family:var(--font-heading); font-size:18px; font-weight:900;">${trip.name.toUpperCase()}</h3>
                 </div>
                 <div style="text-align:right;">
-                    <span style="font-size:10px; font-weight:700;">PASSENGER</span>
-                    <div style="font-weight:900; font-size:13px;">${b.passengerName}</div>
+                    <span style="font-size:10px; font-weight:700;">PASSENGER (${travelersCount})</span>
+                    <div style="font-weight:900; font-size:13px;">${passengerName}</div>
                 </div>
             </div>
 
@@ -5096,16 +5260,17 @@ function openActiveBoardingPassModal(bookingRef = null) {
                     </div>
                     <div>
                         <div class="ticket-label">Booking Reference / PNR</div>
-                        <div class="ticket-val mono">${b.bookingId}</div>
+                        <div class="ticket-val mono">${ref}</div>
+                        <div style="font-size:10px; color:var(--gold-light);">🗓️ Departure: ${travelDate}</div>
                     </div>
                     <div>
                         <div class="ticket-label">Departure Hub & Point</div>
-                        <div class="ticket-val" style="font-size:12px;">${tier.departureHub}</div>
+                        <div class="ticket-val" style="font-size:12px;">${tier.departureHub} (${org})</div>
                     </div>
                     <div>
                         <div class="ticket-label">Arrival & Accommodation</div>
                         <div class="ticket-val" style="color:var(--gold-light); font-size:12px;">${tier.stayName}</div>
-                        <div style="font-size:10px; color:#86EFAC;">● CONFIRMED & ACTIVE</div>
+                        <div style="font-size:10px; color:#86EFAC;">${statusLabel}</div>
                     </div>
                 </div>
 
@@ -5116,7 +5281,7 @@ function openActiveBoardingPassModal(bookingRef = null) {
                     <div style="background:var(--bg-dark); border:1px solid var(--glass-border); border-radius:var(--radius-md); padding:12px;">
                         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
                             <span style="font-size:11px; font-weight:800; color:#7DD3FC;"><i class="fa-solid fa-ticket"></i> Transport Voucher</span>
-                            <span style="font-size:10px; color:var(--gold-light); font-weight:700;">${tier.price}</span>
+                            <span style="font-size:10px; color:var(--gold-light); font-weight:700;">Total Paid: ₹${Number(matchedBooking.total_amount || tier.budgetValue || 0).toLocaleString('en-IN')}</span>
                         </div>
                         <div style="font-size:11px; color:var(--text-secondary);">
                             ${tier.transportDetails}<br>
@@ -5139,13 +5304,13 @@ function openActiveBoardingPassModal(bookingRef = null) {
                 <!-- Barcode -->
                 <div style="margin-top:16px; text-align:center;">
                     <div style="font-family:var(--font-mono); font-size:24px; letter-spacing:4px; color:var(--gold-primary);">|||| | ||||| || |||||| | |||</div>
-                    <div style="font-size:9px; color:var(--text-muted); letter-spacing:1px; margin-top:2px;">OFFICIAL DIGITAL COMPANION PASS · VALID FOR ALL INCLUSIONS</div>
+                    <div style="font-size:9px; color:var(--text-muted); letter-spacing:1px; margin-top:2px;">OFFICIAL DIGITAL COMPANION PASS · ${ref}</div>
                 </div>
             </div>
         </div>
 
         <div style="display:flex; gap:10px; flex-wrap:wrap;">
-            <button class="gold-btn" style="flex:1;" onclick="closeModal('boardingPassModal'); openTripLiveTrackingModal('${b.bookingId}');">
+            <button class="gold-btn" style="flex:1;" onclick="closeModal('boardingPassModal'); openTripLiveTrackingModal('${ref}');">
                 <i class="fa-solid fa-satellite-dish"></i> Live Trip Tracking & Driver Chat
             </button>
             <button class="glass-btn" onclick="closeModal('boardingPassModal'); startLiveGuideForTrip('${trip.id}');">
@@ -5156,8 +5321,6 @@ function openActiveBoardingPassModal(bookingRef = null) {
             </button>
         </div>
     `;
-
-    openModal('boardingPassModal');
 }
 
 // RENDER: POCKET GUIDE SCREEN
@@ -5213,7 +5376,7 @@ function renderPocketGuide() {
     const currentDay = trip.days[store.activeGuideDayIndex] || trip.days[0];
     document.getElementById('guideDayTitle').textContent = `Day ${currentDay.dayNumber}: ${currentDay.title}`;
     document.getElementById('guideDaySummary').textContent = currentDay.summary;
-    document.getElementById('guideCreatorSecretTip').innerHTML = `<strong>✦ Creator Secret Tip:</strong> ${currentDay.creatorSecretTip}`;
+    document.getElementById('guideCreatorSecretTip').innerHTML = `<strong>✦ Insider Secret Tip:</strong> ${currentDay.creatorSecretTip}`;
 
     const totalStops = currentDay.stops.length;
     let visitedCount = 0;
@@ -5340,8 +5503,8 @@ function scrubTimelineStage(val) {
         { pill: `🟢 LIVE · DEPARTURE FROM ${org}`, time: "06:00 AM", title: `🛫 ${tier.departureHub}`, desc: `${tier.transportType} departure in progress.` },
         { pill: `🛬 LIVE · ARRIVAL & LOCAL TRANSFER`, time: "08:15 AM", title: `📍 ${tier.arrivalStation}`, desc: `Transfer via ${tier.transferMode}.` },
         { pill: `🏨 LIVE · CHECK-IN AT ${tier.stayName}`, time: "11:00 AM", title: `🏨 ${tier.stayName}`, desc: `Check-in completed. ${tier.stayType}.` },
-        { pill: "🌅 LIVE · EVENING CLIFF SUNDOWNER", time: "05:30 PM", title: "🌅 Golden Hour Sunset & Creator Food Trail", desc: "Golden hour sunset light over the bay. Reserved table ready." },
-        { pill: "🌌 LIVE · NIGHT TRAIL & DINNER", time: "09:00 PM", title: "🍲 Food Crawl & Local Vibes", desc: "Creator verified dinner spots & local night trail." }
+        { pill: "🌅 LIVE · EVENING CLIFF SUNDOWNER", time: "05:30 PM", title: "🌅 Golden Hour Sunset & Local Food Trail", desc: "Golden hour sunset light over the bay. Reserved table ready." },
+        { pill: "🌌 LIVE · NIGHT TRAIL & DINNER", time: "09:00 PM", title: "🍲 Food Crawl & Local Vibes", desc: "Verified local dinner spots & night trail." }
     ];
 
     const current = stages[store.timelineScrubIndex] || stages[0];
@@ -5898,18 +6061,18 @@ function promptAddNewTrip() {
     const newTrip = {
         id: id,
         name: name,
-        headline: "Handcrafted creator route, coffee estates & misty peaks.",
+        headline: "Handcrafted curated route, coffee estates & misty peaks.",
         description: `Verified 3-day itinerary exploring the hidden gems and secret trails of ${name}.`,
         vibe: "CHILL",
         duration: "3D · 2N",
         imageUrl: "https://images.unsplash.com/photo-1590001155093-a3c66ab0c3ff?w=800&q=80",
-        heroTags: [name, "Creator Verified", "Coffee Estates"],
+        heroTags: [name, "Locally Verified", "Coffee Estates"],
         creatorNote: "Scouted and verified by ComeTripWithMe.",
         airportInfo: { primaryCode: "MYQ", primaryName: "Mysore / BLR Gateway" },
         tiers: {
             "budget": { tierName: "🎒 Budget Backpacker", price: "₹2,999", transportType: "🚌 AC Sleeper Bus", transportDetails: "KSRTC Multi-Axle Bus", departureHub: "Satellite ISBT", arrivalStation: `${name} Bus Stand`, transferMode: "Scooty Handover", stayName: "Zostel Coorg / Plantation Dorm", stayType: "Plantation Hostel Dorm", stayAddress: `${name} Estate Rd`, inclusions: ["Dorm Bed", "Scooty with Helmet", "Coffee Trail Walk"], pnrPrefix: `CTWM-BUD-${id.toUpperCase()}` },
             "mid": { tierName: "✨ Mid-Tier Best Value", price: "₹6,499", transportType: "🚖 Private AC Highway Cab", transportDetails: "Private AC Ertiga/Dzire directly from Bengaluru/Mysore", departureHub: "Doorstep Pickup / Airport Gateway", arrivalStation: `${name} Villa`, transferMode: "Private AC Cab for 3 Days", stayName: "Misty Plantation Estate Villa", stayType: "3-Star Boutique Cottage", stayAddress: "Coffee Estate, Karnataka", inclusions: ["Private Plantation Cottage", "Private Cab", "Estate Breakfasts"], pnrPrefix: `CTWM-MID-${id.toUpperCase()}` },
-            "luxury": { tierName: "🌟 Luxury Creator Escape", price: "₹16,999", transportType: "🚖 Innova Crysta Chauffeur", transportDetails: "Dedicated Luxury Innova Crysta Chauffeur for all 3 days", departureHub: "VIP Doorstep Chauffeur", arrivalStation: "Resort Portico", transferMode: "Dedicated Innova Chauffeur 24/7", stayName: "Evolve Back Luxury Plantation Resort", stayType: "5-Star Private Pool Villa", stayAddress: `${name} Luxury Enclave`, inclusions: ["5-Star Private Pool Villa", "Dedicated Innova Chauffeur", "Private Plantation Naturalist", "All Gourmet Meals"], pnrPrefix: `CTWM-LUX-${id.toUpperCase()}` }
+            "luxury": { tierName: "🌟 Luxury Signature Escape", price: "₹16,999", transportType: "🚖 Innova Crysta Chauffeur", transportDetails: "Dedicated Luxury Innova Crysta Chauffeur for all 3 days", departureHub: "VIP Doorstep Chauffeur", arrivalStation: "Resort Portico", transferMode: "Dedicated Innova Chauffeur 24/7", stayName: "Evolve Back Luxury Plantation Resort", stayType: "5-Star Private Pool Villa", stayAddress: `${name} Luxury Enclave`, inclusions: ["5-Star Private Pool Villa", "Dedicated Innova Chauffeur", "Private Plantation Naturalist", "All Gourmet Meals"], pnrPrefix: `CTWM-LUX-${id.toUpperCase()}` }
         },
         days: [
             {
@@ -6106,7 +6269,8 @@ window.addEventListener('DOMContentLoaded', () => {
 });
 
 // ==================== COMETRIPWITHME API & STATE ENGINE ====================
-const API_BASE = (window.location.port === '8000' ? '' : 'http://localhost:8000') + '/api/v1';
+const _isDevStaticServer = window.location.protocol === 'file:' || ((window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') && window.location.port && window.location.port !== '8000');
+const API_BASE = (_isDevStaticServer ? 'http://localhost:8000' : '') + '/api/v1';
 
 // Active session and current user state
 store.currentUser = null;
@@ -6310,7 +6474,7 @@ async function openUserProfileModal() {
                 <div style="display:flex; justify-content:space-between; align-items:flex-start;">
                     <div>
                         <h3 style="font-family:var(--font-heading); font-size:18px; font-weight:800; color:#fff;">${data.display_name}</h3>
-                        <p style="font-size:12px; color:var(--gold-light); margin-top:2px;">📍 ${data.city} · Verified Creator Traveler</p>
+                        <p style="font-size:12px; color:var(--gold-light); margin-top:2px;">📍 ${data.city} · Verified Traveler</p>
                         <p style="font-size:11px; color:var(--text-secondary); margin-top:4px;">✉️ ${data.email || 'No email'} · 📞 ${data.phone || 'No phone'}</p>
                     </div>
                     <span class="gold-badge" style="font-size:10px;"><i class="fa-solid fa-shield-halved"></i> Active</span>
@@ -6384,6 +6548,8 @@ let activeBookingTripState = {
     tripId: null,
     tierKey: 'mid',
     travelersCount: 2,
+    travelDate: null,
+    customPreferences: [],
     discountAmount: 2000,
     voucherCode: 'EARLYBIRD'
 };
@@ -6394,11 +6560,17 @@ function openPreBookingItineraryModal(tripId) {
 
     activeBookingTripState.tripId = trip.id;
     activeBookingTripState.tierKey = store.getTripTier(trip.id) || 'mid';
-    const tier = trip.tiers[activeBookingTripState.tierKey] || trip.tiers['mid'];
+    if (!activeBookingTripState.travelDate) {
+        activeBookingTripState.travelDate = getDefaultUpcomingFriday();
+    }
 
     document.getElementById('preBookTripTitle').textContent = `${trip.name} · Complete Itinerary`;
     renderPreBookingModalContent();
     openModal('preBookingModal');
+}
+
+function setPreBookingTravelDate(val) {
+    if (val) activeBookingTripState.travelDate = val;
 }
 
 function updatePreBookingTravelers(delta) {
@@ -6448,7 +6620,7 @@ function renderPreBookingModalContent() {
                     ✨ Mid-Tier Best Value
                 </button>
                 <button class="tier-pill-btn ${activeBookingTripState.tierKey === 'luxury' ? 'active-tier-luxury' : ''}" onclick="setPreBookingTier('luxury')">
-                    🌟 Luxury Creator
+                    🌟 Luxury Signature
                 </button>
             </div>
         </div>
@@ -6473,7 +6645,7 @@ function renderPreBookingModalContent() {
                         
                         ${d.creatorSecretTip ? `
                             <div class="insider-tip-box" style="margin:6px 0; font-size:10px; padding:6px 10px;">
-                                <strong>✦ Creator Tip:</strong> ${d.creatorSecretTip}
+                                <strong>✦ Insider Tip:</strong> ${d.creatorSecretTip}
                             </div>
                         ` : ''}
 
@@ -6508,12 +6680,17 @@ function renderPreBookingModalContent() {
             <div style="display:flex; flex-wrap:wrap; gap:6px;">
                 ${tier.inclusions.map(inc => `<span class="tag-pill" style="font-size:10px;">✓ ${inc}</span>`).join('')}
             </div>
+            ${activeBookingTripState.customPreferences && activeBookingTripState.customPreferences.length > 0 ? `
+                <div style="margin-top:8px; padding-top:8px; border-top:1px solid var(--glass-border-subtle); font-size:10px; color:#38BDF8;">
+                    <strong>✦ Custom Route Preferences:</strong> ${activeBookingTripState.customPreferences.join(' · ')}
+                </div>
+            ` : ''}
         </div>
 
         <!-- Traveler Form -->
         <div style="background:var(--bg-dark); border:1px solid var(--glass-border); border-radius:var(--radius-md); padding:14px; margin-bottom:16px;">
             <h4 style="font-size:13px; font-weight:800; color:#fff; margin-bottom:10px;">
-                <i class="fa-solid fa-user-group"></i> Traveler Details
+                <i class="fa-solid fa-user-group"></i> Traveler & Departure Details
             </h4>
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
                 <span style="font-size:12px; color:var(--text-secondary);">Number of Travelers:</span>
@@ -6524,7 +6701,7 @@ function renderPreBookingModalContent() {
                 </div>
             </div>
 
-            <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:8px;">
                 <div class="auth-form-group">
                     <label class="auth-label">Primary Traveler Name</label>
                     <input type="text" class="auth-input" id="pbLeadName" value="${u.display_name || ''}" placeholder="Full Name" required>
@@ -6533,6 +6710,10 @@ function renderPreBookingModalContent() {
                     <label class="auth-label">WhatsApp Phone Number</label>
                     <input type="tel" class="auth-input" id="pbLeadPhone" value="${u.phone || ''}" placeholder="+91..." required>
                 </div>
+            </div>
+            <div class="auth-form-group">
+                <label class="auth-label">Departure Date</label>
+                <input type="date" class="auth-input" id="pbTravelDateInput" value="${activeBookingTripState.travelDate || getDefaultUpcomingFriday()}" onchange="setPreBookingTravelDate(this.value)" required>
             </div>
         </div>
 
@@ -6572,10 +6753,14 @@ function renderPreBookingModalContent() {
 async function proceedToPaymentGateway() {
     const leadName = document.getElementById('pbLeadName').value.trim();
     const leadPhone = document.getElementById('pbLeadPhone').value.trim();
+    const dateEl = document.getElementById('pbTravelDateInput');
+    const selectedDate = (dateEl && dateEl.value) ? dateEl.value : (activeBookingTripState.travelDate || getDefaultUpcomingFriday());
     if (!leadName || !leadPhone) {
         showToast('Please fill primary traveler name and phone number.');
         return;
     }
+
+    activeBookingTripState.travelDate = selectedDate;
 
     const trip = store.getTrip(activeBookingTripState.tripId);
     const tier = trip.tiers[activeBookingTripState.tierKey] || trip.tiers['mid'];
@@ -6593,7 +6778,7 @@ async function proceedToPaymentGateway() {
         trip_title: trip.name,
         tier: activeBookingTripState.tierKey.toUpperCase(),
         departure_city: store.selectedOrigin + " (" + store.selectedOrigin + ")",
-        travel_date: "Upcoming Friday",
+        travel_date: selectedDate,
         travelers_count: count,
         traveler_details: [
             { name: leadName, phone: leadPhone, email: store.currentUser.email || 'traveler@cometripwithme.com', age: 26 }
@@ -6607,6 +6792,7 @@ async function proceedToPaymentGateway() {
             tripName: trip.name,
             duration: trip.duration,
             tier: tier.tierName,
+            preferences: activeBookingTripState.customPreferences || [],
             days: trip.days
         }
     };
@@ -6736,13 +6922,65 @@ async function simulatePaymentCapture() {
         store.data.userBooking.selectedTier = currentBookingData.tier.toLowerCase().includes('lux') ? 'luxury' : (currentBookingData.tier.toLowerCase().includes('bud') ? 'budget' : 'mid');
         store.save();
 
-        // IMMEDIATELY OPEN POST-PAYMENT LIVE UPDATES INTERFACE!
+        // Celebratory Pre-Trip Confirmation & Journey Readiness Bridge
         setTimeout(() => {
-            openTripLiveTrackingModal(currentBookingData.booking_reference);
-        }, 400);
+            showPostBookingCelebrationModal(currentBookingData);
+        }, 350);
     } catch(err) {
         showToast(`Payment error: ${err.message}`);
     }
+}
+
+function showPostBookingCelebrationModal(booking) {
+    const body = document.getElementById('tripLiveTrackingModalBody');
+    const trip = store.getTrip(booking.trip_id || 'goa');
+    document.getElementById('liveTrackingTripTitle').textContent = `🎉 You're Going to ${trip.name}!`;
+
+    const ref = booking.booking_reference;
+    const travelDate = booking.travel_date || activeBookingTripState.travelDate || 'Upcoming';
+
+    body.innerHTML = `
+        <div style="text-align:center; padding:26px 14px;">
+            <div style="width:72px; height:72px; border-radius:50%; background:rgba(34,197,94,0.15); border:2px solid #22C55E; display:flex; align-items:center; justify-content:center; margin:0 auto 16px; font-size:30px; color:#86EFAC; box-shadow:0 0 28px rgba(34,197,94,0.3);">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <span class="gold-badge" style="margin-bottom:8px;">✦ BOOKING CONFIRMED · PNR ${ref}</span>
+            <h2 style="font-family:var(--font-heading); font-size:22px; font-weight:900; color:#fff; margin:6px 0;">
+                Pack Your Bags for ${trip.name}!
+            </h2>
+            <p style="font-size:12px; color:var(--text-secondary); line-height:1.6; max-width:400px; margin:0 auto 18px;">
+                Departure scheduled for <strong style="color:var(--gold-light);">${travelDate}</strong> from <strong style="color:#38BDF8;">${booking.departure_city}</strong>. Your stays, fleet chauffeurs, pickup PINs, and audio storytelling are now active.
+            </p>
+
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; max-width:420px; margin:0 auto 20px; text-align:left;">
+                <div style="background:var(--bg-dark); border:1px solid var(--glass-border); border-radius:var(--radius-md); padding:12px;">
+                    <div style="font-size:10px; color:var(--gold-primary); font-weight:800;">STEP 1 · PASS READY</div>
+                    <div style="font-size:12px; font-weight:700; color:#fff; margin-top:3px;">Official QR Pass Issued</div>
+                    <div style="font-size:10px; color:var(--text-muted); margin-top:2px;">Hotels & transport vouchers unlocked.</div>
+                </div>
+                <div style="background:var(--bg-dark); border:1px solid var(--glass-border); border-radius:var(--radius-md); padding:12px;">
+                    <div style="font-size:10px; color:#38BDF8; font-weight:800;">STEP 2 · FLEET ASSIGNED</div>
+                    <div style="font-size:12px; font-weight:700; color:#fff; margin-top:3px;">6 Sequential Trip Legs</div>
+                    <div style="font-size:10px; color:var(--text-muted); margin-top:2px;">Chauffeurs + WhatsApp dispatch live.</div>
+                </div>
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap:10px; max-width:380px; margin:0 auto;">
+                <button class="gold-btn" style="padding:12px 18px; font-size:13px;" onclick="openTripLiveTrackingModal('${ref}')">
+                    <i class="fa-solid fa-satellite-dish"></i> Launch Live Trip Mission Control
+                </button>
+                <div style="display:flex; gap:8px;">
+                    <button class="glass-btn" style="flex:1; font-size:11px;" onclick="closeModal('tripLiveTrackingModal'); openActiveBoardingPassModal('${ref}');">
+                        <i class="fa-solid fa-ticket"></i> View Digital Pass
+                    </button>
+                    <button class="glass-btn" style="flex:1; font-size:11px;" onclick="closeModal('tripLiveTrackingModal'); switchTab('saved');">
+                        <i class="fa-solid fa-list-check"></i> Packing Checklist
+                    </button>
+                </div>
+            </div>
+        </div>
+    `;
+    openModal('tripLiveTrackingModal');
 }
 
 // ==================== POST-PAYMENT LIVE UPDATES MISSION CONTROL ====================
@@ -6832,7 +7070,8 @@ async function openTripLiveTrackingModal(bookingRef = null) {
         const legsRes = await fetch(`${API_BASE}/bookings/${ref}/legs`);
         const legs = await legsRes.json();
 
-        // Determine currently active instance
+        // Determine currently active instance & whether full journey completed
+        const allCompleted = legs.length > 0 && legs.every(l => l.status === 'COMPLETED');
         let currentLegIndex = legs.findIndex(l => l.status !== 'COMPLETED');
         if (currentLegIndex === -1) currentLegIndex = legs.length - 1;
         const activeLeg = legs[currentLegIndex] || legs[0];
@@ -6843,7 +7082,27 @@ async function openTripLiveTrackingModal(bookingRef = null) {
         const travelerName = store.currentUser ? store.currentUser.display_name : 'Traveler';
         const activeWaMsg = encodeURIComponent(`Hi ${activeLeg.driver_name}, I'm ${travelerName} (Booking: ${passData.booking_reference}). Regarding: ${activeLeg.title}. My pickup location: ${activeLeg.pickup_location}.`);
 
+        const postTripBanner = allCompleted ? `
+            <div style="background:linear-gradient(135deg, rgba(34,197,94,0.16), rgba(232,201,122,0.14)); border:1px solid rgba(34,197,94,0.45); border-radius:var(--radius-lg); padding:16px; margin-bottom:14px; text-align:center;">
+                <span class="gold-badge" style="margin-bottom:6px; background:rgba(34,197,94,0.2); color:#86EFAC;">✦ JOURNEY COMPLETED</span>
+                <h3 style="font-family:var(--font-heading); font-size:18px; font-weight:900; color:#fff;">Welcome Back from ${passData.trip_title}!</h3>
+                <p style="font-size:11px; color:var(--text-secondary); margin:4px 0 12px;">All ${legs.length} trip legs completed safely. How was your chauffeur & stay experience?</p>
+                <div style="display:flex; justify-content:center; gap:6px; margin-bottom:12px;" id="postTripStarRow">
+                    ${[1,2,3,4,5].map(st => `<button class="filter-chip" style="padding:5px 10px;" onclick="submitTripQuickRating('${passData.booking_reference}', ${st}, this)">⭐ ${st}</button>`).join('')}
+                </div>
+                <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+                    <button class="gold-btn" style="padding:7px 14px; font-size:11px;" onclick="closeModal('tripLiveTrackingModal'); switchTab('explore'); scrollToRouteBuilder();">
+                        <i class="fa-solid fa-compass"></i> Plan Next Getaway
+                    </button>
+                    <button class="glass-btn" style="padding:7px 14px; font-size:11px;" onclick="resetTripInstances('${passData.booking_reference}')">
+                        <i class="fa-solid fa-rotate-left"></i> Replay Timeline
+                    </button>
+                </div>
+            </div>
+        ` : '';
+
         body.innerHTML = `
+            ${postTripBanner}
             <!-- Live Mission Control HUD -->
             <div class="tracker-hud-banner">
                 <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px;">
@@ -6902,9 +7161,10 @@ async function openTripLiveTrackingModal(bookingRef = null) {
                     <!-- Active Chauffeur Card -->
                     <div class="driver-info-box" style="margin-bottom:12px;">
                         <div>
-                            <div style="font-size:13px; font-weight:800; color:#fff; display:flex; align-items:center; gap:6px;">
+                            <div style="font-size:13px; font-weight:800; color:#fff; display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
                                 <i class="fa-solid fa-id-badge" style="color:var(--gold-primary);"></i> ${activeLeg.driver_name || 'Destination Chauffeur'}
                                 <span style="font-size:10px; color:#22C55E;"><i class="fa-solid fa-circle-check"></i> Verified</span>
+                                ${activeLeg.otp_code ? `<span style="background:rgba(232,201,122,0.18); border:1px solid var(--gold-primary); color:var(--gold-light); font-family:var(--font-mono); font-size:10px; padding:1px 7px; border-radius:4px;">🔑 PIN: ${activeLeg.otp_code}</span>` : ''}
                             </div>
                             <div style="font-size:11px; color:var(--text-muted); margin-top:2px;">
                                 🚗 ${activeLeg.vehicle_model} · <span style="font-family:var(--font-mono); color:#7DD3FC;">${activeLeg.vehicle_number}</span>
@@ -6917,7 +7177,7 @@ async function openTripLiveTrackingModal(bookingRef = null) {
                         </div>
                     </div>
 
-                    <!-- Actions for Active Chauffeur (including WhatsApp) -->
+                    <!-- Actions for Active Chauffeur (including WhatsApp & Pocket Guide link) -->
                     <div style="display:flex; gap:8px; flex-wrap:wrap;">
                         <button class="gold-btn" style="flex:1; min-width:130px; padding:8px 12px; font-size:11px;" onclick="openDriverChatModal('${activeLeg.id}', '${activeLeg.title}', '${activeLeg.driver_name}', '${activeLeg.driver_phone}', '${activeLeg.vehicle_model}', '${passData.booking_reference}', '${activeLeg.pickup_location}')">
                             <i class="fa-solid fa-message"></i> Text Driver ${activeLeg.messages_count > 0 ? `(${activeLeg.messages_count})` : ''}
@@ -6928,6 +7188,9 @@ async function openTripLiveTrackingModal(bookingRef = null) {
                         <a href="tel:${activeLeg.driver_phone}" class="glass-btn" style="padding:8px 12px; font-size:11px; text-decoration:none;">
                             <i class="fa-solid fa-phone"></i> Call
                         </a>
+                        <button class="glass-btn" style="padding:8px 12px; font-size:11px; border-color:rgba(232,201,122,0.45); color:var(--gold-light);" onclick="closeModal('tripLiveTrackingModal'); startLiveGuideForTrip('${passData.trip_id}');">
+                            <i class="fa-solid fa-headphones"></i> Audio Guide & Food
+                        </button>
                     </div>
                 </div>
 
@@ -6981,11 +7244,12 @@ async function openTripLiveTrackingModal(bookingRef = null) {
                                 🏁 <strong>Dropoff:</strong> ${leg.dropoff_location}
                             </div>
 
-                            <!-- Driver Info Box with Destination WhatsApp -->
+                            <!-- Driver Info Box with Destination WhatsApp & Pickup PIN -->
                             <div class="driver-info-box">
                                 <div>
-                                    <div style="font-size:12px; font-weight:800; color:#fff;">
-                                        <i class="fa-solid fa-id-badge"></i> ${leg.driver_name || 'Driver Assigned'}
+                                    <div style="font-size:12px; font-weight:800; color:#fff; display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                                        <span><i class="fa-solid fa-id-badge"></i> ${leg.driver_name || 'Driver Assigned'}</span>
+                                        ${leg.otp_code ? `<span style="background:rgba(232,201,122,0.16); border:1px solid rgba(232,201,122,0.45); color:var(--gold-light); font-family:var(--font-mono); font-size:9px; padding:1px 6px; border-radius:4px;">🔑 PIN: ${leg.otp_code}</span>` : ''}
                                     </div>
                                     <div style="font-size:11px; color:var(--text-muted);">
                                         🚗 ${leg.vehicle_model} · <span style="font-family:var(--font-mono); color:#7DD3FC;">${leg.vehicle_number}</span>
@@ -7004,7 +7268,7 @@ async function openTripLiveTrackingModal(bookingRef = null) {
                                 </p>
                             ` : ''}
 
-                            <!-- Action Controls: Text Driver, WhatsApp Driver & Update Number -->
+                            <!-- Action Controls: Text Driver, WhatsApp Driver, Call & Sightseeing Audio Guide -->
                             <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:10px;">
                                 <button class="gold-btn" style="flex:1; padding:7px 10px; font-size:11px;" onclick="openDriverChatModal('${leg.id}', '${leg.title}', '${leg.driver_name}', '${leg.driver_phone}', '${leg.vehicle_model}', '${passData.booking_reference}', '${leg.pickup_location}')">
                                     <i class="fa-solid fa-message"></i> Text Driver ${leg.messages_count > 0 ? `(${leg.messages_count})` : ''}
@@ -7015,9 +7279,11 @@ async function openTripLiveTrackingModal(bookingRef = null) {
                                 <a href="tel:${leg.driver_phone}" class="glass-btn" style="padding:7px 10px; font-size:11px; text-decoration:none;">
                                     <i class="fa-solid fa-phone"></i> Call
                                 </a>
-                                <button class="glass-btn" style="padding:7px 10px; font-size:11px; border-color:rgba(245, 158, 11, 0.4); color:#FCD34D;" onclick="openOperatorDriverModal('${leg.id}', '${leg.title}', '${leg.driver_name}', '${leg.driver_phone}', '${leg.vehicle_model}', '${leg.vehicle_number}', '${leg.status}')">
-                                    <i class="fa-solid fa-pen-to-square"></i> Update Phone
-                                </button>
+                                ${leg.leg_type === 'ACTIVITY_TRANSFER' ? `
+                                    <button class="glass-btn" style="padding:7px 10px; font-size:11px; border-color:rgba(232,201,122,0.45); color:var(--gold-light);" onclick="closeModal('tripLiveTrackingModal'); startLiveGuideForTrip('${passData.trip_id}');">
+                                        <i class="fa-solid fa-headphones"></i> Audio & Stops
+                                    </button>
+                                ` : ''}
                             </div>
                         </div>
                     `;
@@ -7069,6 +7335,15 @@ async function resetTripInstances(bookingRef) {
     } catch(e) {
         showToast('Error resetting legs: ' + e.message);
     }
+}
+
+function submitTripQuickRating(bookingRef, stars, btn) {
+    const row = document.getElementById('postTripStarRow');
+    if (row) {
+        row.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+    }
+    if (btn) btn.classList.add('active');
+    showToast(`🌟 Thank you for rating trip ${bookingRef} (${stars}/5)! Your feedback helps elevate our fleet.`);
 }
 
 // ==================== IN-APP DRIVER TEXT MESSAGING ====================
@@ -7395,6 +7670,10 @@ async function escalateToHumanSupport() {
 // Hook into page load
 window.addEventListener('DOMContentLoaded', () => {
     updateAuthUI();
+    const routeDate = document.getElementById('homeRouteDateInput');
+    if (routeDate && !routeDate.value && typeof getDefaultUpcomingFriday === 'function') {
+        routeDate.value = getDefaultUpcomingFriday();
+    }
     if (typeof calculateHomeRouteEstimate === 'function') {
         calculateHomeRouteEstimate();
     }

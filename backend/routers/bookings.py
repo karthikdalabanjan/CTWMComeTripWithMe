@@ -54,6 +54,11 @@ def seed_default_trip_legs(booking: Booking, db: Session) -> List[TripLeg]:
         dest_driver = "Murugan Selvam (ECR Coastal Driver)"
         dest_vehicle = "Innova Crysta" if is_luxury else "Etios AC"
         dest_plate = "TN-07-BZ-9021"
+    elif "meghalaya" in booking.trip_id.lower():
+        dest_phone = "+91 98620 44112"
+        dest_driver = "Banbha Kharlukhi (Shillong & Sohra Driver)"
+        dest_vehicle = "Toyota Innova Crysta 4x4" if is_luxury else "Maruti Ertiga Hill AC"
+        dest_plate = "ML-05-T-2109"
 
     legs_specs = [
         {

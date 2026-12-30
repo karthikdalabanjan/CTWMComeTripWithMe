@@ -86,7 +86,7 @@ class DevAgentService:
                     "inclusions": ["Private AC Room", "Airport Transfers", "Cafe Breakfasts", "Pocket Audio Guide"]
                 },
                 "luxury": {
-                    "tierName": "🌟 Luxury Creator Escape",
+                    "tierName": "🌟 Luxury Signature Escape",
                     "price": "₹49,999",
                     "budgetValue": 49999,
                     "transportType": "✈️ Premium Flight + 🚖 Innova Crysta Chauffeur",
