@@ -2277,11 +2277,305 @@
             color: #7DD3FC;
         }
 
+        /* ==================== PLAIN EDITORIAL GUEST LANDING ==================== */
+        .guest-editorial-landing {
+            width: 100%;
+            min-height: 100vh;
+            background: #07090E;
+            color: var(--text-primary);
+            padding: 20px 24px 64px;
+        }
+        .guest-editorial-inner {
+            max-width: 1040px;
+            margin: 0 auto;
+        }
+        .guest-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0 24px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            margin-bottom: 28px;
+        }
+        .guest-brand {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            font-family: var(--font-heading);
+        }
+        .guest-brand-title {
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            color: var(--gold-light);
+        }
+        .guest-brand-sub {
+            font-size: 12px;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+        .guest-nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .guest-signin-btn {
+            background: rgba(232, 201, 122, 0.12);
+            border: 1px solid rgba(232, 201, 122, 0.45);
+            color: var(--gold-light);
+            padding: 8px 18px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+        .guest-signin-btn:hover {
+            background: var(--gold-primary);
+            color: #07090E;
+        }
+        .guest-join-btn {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            color: var(--text-secondary);
+            padding: 8px 16px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+        .guest-join-btn:hover {
+            border-color: rgba(255, 255, 255, 0.35);
+            color: #fff;
+        }
+        .guest-video-stage {
+            position: relative;
+            width: 100%;
+            height: clamp(290px, 50vh, 460px);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            background: #0B0E16;
+            margin-bottom: 44px;
+        }
+        .guest-video-element {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            filter: brightness(0.74) contrast(1.04);
+        }
+        .guest-video-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(7, 9, 14, 0.18) 0%, rgba(7, 9, 14, 0.45) 55%, rgba(7, 9, 14, 0.9) 100%);
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+        }
+        .guest-kicker {
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            margin-bottom: 8px;
+        }
+        .guest-video-title {
+            font-family: var(--font-heading);
+            font-size: clamp(24px, 3.6vw, 38px);
+            font-weight: 700;
+            line-height: 1.16;
+            color: #fff;
+            max-width: 620px;
+            margin: 0 0 10px;
+        }
+        .guest-video-desc {
+            font-size: 14px;
+            line-height: 1.6;
+            color: rgba(248, 250, 252, 0.78);
+            max-width: 540px;
+            margin: 0 0 20px;
+        }
+        .guest-video-controls {
+            position: absolute;
+            top: 18px;
+            right: 18px;
+            display: flex;
+            gap: 8px;
+        }
+        .guest-video-toggle {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: rgba(7, 9, 14, 0.58);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            color: #fff;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+        }
+        .guest-section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 22px;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .guest-section-title {
+            font-family: var(--font-heading);
+            font-size: 22px;
+            font-weight: 700;
+            color: #fff;
+        }
+        .guest-section-sub {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+        .guest-blogs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-bottom: 48px;
+        }
+        .guest-blog-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 16px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .guest-blog-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(232, 201, 122, 0.35);
+            background: rgba(255, 255, 255, 0.035);
+        }
+        .guest-blog-cover {
+            width: 100%;
+            height: 185px;
+            object-fit: cover;
+            display: block;
+        }
+        .guest-blog-body {
+            padding: 18px 20px 20px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+        .guest-blog-meta {
+            font-size: 11px;
+            color: var(--gold-light);
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+        .guest-blog-title {
+            font-family: var(--font-heading);
+            font-size: 17px;
+            font-weight: 700;
+            line-height: 1.35;
+            color: #fff;
+            margin: 0 0 8px;
+        }
+        .guest-blog-excerpt {
+            font-size: 13px;
+            line-height: 1.55;
+            color: var(--text-muted);
+            margin: 0 0 14px;
+            flex: 1;
+        }
+        .guest-blog-readmore {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+        .guest-footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding-top: 22px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
     </style>
 </head>
 <body>
 
-<div class="workspace-shell">
+<!-- ================= PLAIN AESTHETIC GUEST HOMESCREEN (VIDEO + BLOGS) ================= -->
+<div class="guest-editorial-landing" id="guestEditorialLanding">
+    <div class="guest-editorial-inner">
+        <nav class="guest-nav">
+            <div class="guest-brand">
+                <span class="guest-brand-title">✦ COMETRIPWITHME</span>
+                <span class="guest-brand-sub">Travel Journal</span>
+            </div>
+            <div class="guest-nav-actions">
+                <button type="button" class="guest-join-btn" onclick="openAuthModal('register')">Create Account</button>
+                <button type="button" class="guest-signin-btn" onclick="openAuthModal('login')">Sign In</button>
+            </div>
+        </nav>
+
+        <!-- Ambient Playing Video Hero -->
+        <section class="guest-video-stage" aria-label="Featured travel film">
+            <video id="guestHeroVideo" class="guest-video-element" autoplay muted loop playsinline preload="auto" poster="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1400&q=80">
+                <source src="https://assets.mixkit.co/videos/44391/44391-360.mp4" type="video/mp4">
+                <source src="https://upload.wikimedia.org/wikipedia/commons/9/91/Mesa_del_Mar_waves_2.webm" type="video/webm">
+            </video>
+            <div class="guest-video-controls">
+                <button type="button" class="guest-video-toggle" id="guestVideoPlayBtn" onclick="toggleGuestHeroVideo()" title="Pause / Play film">
+                    <i class="fa-solid fa-pause"></i>
+                </button>
+            </div>
+            <div class="guest-video-overlay">
+                <span class="guest-kicker">FIELD NOTES · SLOW TRAVEL</span>
+                <h1 class="guest-video-title">Quiet coastlines, mountain passes, and stories from the road.</h1>
+                <p class="guest-video-desc">Read our travel dispatches before your trip. Sign in whenever you're ready to unlock live itineraries, custom routes, and dedicated trip support.</p>
+                <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+                    <button type="button" class="gold-btn" style="padding:10px 22px; font-size:13px;" onclick="openAuthModal('login')">
+                        Sign In to Open Trip App ➔
+                    </button>
+                    <a href="#guestBlogsSection" style="color:rgba(248,250,252,0.82); font-size:12px; text-decoration:none; padding:8px 4px;">
+                        Read Blogs ↓
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Minimal Editorial Travel Blogs -->
+        <section id="guestBlogsSection">
+            <div class="guest-section-header">
+                <div>
+                    <h2 class="guest-section-title">Travel Journal & Dispatches</h2>
+                    <p class="guest-section-sub">Slow essays, early-morning routes, and coastal notes from our scouts</p>
+                </div>
+            </div>
+            <div class="guest-blogs-grid" id="guestBlogsGrid">
+                <!-- Populated by renderGuestBlogs() -->
+            </div>
+        </section>
+
+        <footer class="guest-footer">
+            <span>© 2026 ComeTripWithMe · Travel Journal</span>
+            <button type="button" class="guest-join-btn" style="padding:6px 14px; font-size:11px;" onclick="openAuthModal('login')">
+                Sign In to Access Full Platform
+            </button>
+        </footer>
+    </div>
+</div>
+
+<div class="workspace-shell" id="authenticatedWorkspaceShell" style="display:none;">
 
     <!-- Top Floating Master Bar -->
     <div class="control-pill-bar">
@@ -3393,6 +3687,22 @@
         <div class="modal-body" id="preBookingModalBody">
             <!-- Full day-by-day stops, inclusions, traveler inputs, and realistic pricing breakdown -->
         </div>
+    </div>
+</div>
+
+<!-- ================= MODAL: GUEST BLOG STORY READER ================= -->
+<div class="modal-backdrop" id="guestBlogModal">
+    <div class="modal-dialog" style="max-width:640px;">
+        <div class="modal-header">
+            <div>
+                <span class="gold-badge" style="margin-bottom:4px;" id="guestBlogModalMeta">✦ FIELD DISPATCH</span>
+                <h3 class="modal-title" id="guestBlogModalTitle">Story</h3>
+            </div>
+            <button class="modal-close-btn" onclick="closeModal('guestBlogModal')">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="modal-body" id="guestBlogModalBody" style="padding:22px;"></div>
     </div>
 </div>
 
@@ -6288,7 +6598,127 @@ let currentPaymentOrderData = null;
 let activeChatLegId = null;
 let chatRefreshInterval = null;
 
+// ==================== GUEST EDITORIAL BLOGS & VIDEO HOMESCREEN ====================
+const GUEST_BLOG_STORIES = [
+    {
+        id: "blog-goa",
+        region: "Goa · Coastline",
+        readTime: "4 min read",
+        date: "Field Dispatch · Dec 2026",
+        title: "Chapora at Dawn: The Quiet Trail Above North Goa",
+        imageUrl: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=900&q=80",
+        excerpt: "Before the scooter horns wake up Baga and Anjuna, a dusty red-stone path behind the old jetty opens onto cool sea breeze and empty cliffs.",
+        paragraphs: [
+            "Most visitors reach Chapora Fort around five in the evening, shoulder to shoulder on the western ramparts waiting for sunset. Arrive just after six in the morning instead, parking quietly near the fishing jetty below.",
+            "The salt air sits low over the palms, fishermen mend nets along the Mandovi mouth, and the old Portuguese laterite walls hold the cool calm of night. Walk toward the northern ridge where the Arabian Sea turns pale jade beneath your feet.",
+            "An hour later, follow the coastal lane south toward Assagao for filter coffee and flaky croissants before the midday heat settles in."
+        ]
+    },
+    {
+        id: "blog-meghalaya",
+        region: "Meghalaya · Highlands",
+        readTime: "5 min read",
+        date: "Field Dispatch · Dec 2026",
+        title: "Walking Through Cloud Forests to the Living Bridges of Nongriat",
+        imageUrl: "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=900&q=80",
+        excerpt: "Three thousand stone steps descend into emerald canyon mist where rubber-fig roots have been woven across mountain rivers for centuries.",
+        paragraphs: [
+            "Leaving Tyrna village at first light feels like stepping straight into a living greenhouse. Mist drifts lazily between betel-nut groves while cicadas echo off canyon walls.",
+            "Unlike steel suspension spans, Khasi living root bridges grow stronger with every monsoon. Cross the double-decker root span barefoot onto the smooth boulders near Rainbow Falls, where clear snow-blue water collects in quiet limestone pools.",
+            "On the way back through Shillong, stop in Laitumkhrah for warm red-rice Jadoh and smoky black-sesame dishes served in quiet hillside kitchens."
+        ]
+    },
+    {
+        id: "blog-gokarna",
+        region: "Gokarna · Konkan",
+        readTime: "3 min read",
+        date: "Field Dispatch · Nov 2026",
+        title: "Between Kudle and Half Moon: Walking India's Roadless Coves",
+        imageUrl: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&q=80",
+        excerpt: "No tarmac reaches Half Moon Beach — only a narrow coastal footpath winding over dry headland grass and sea-carved rock shelves.",
+        paragraphs: [
+            "Start from the southern end of Kudle Beach right after sunrise. Within ten minutes the cliff path rises above the surf, framing fishing boats scattered across the bay.",
+            "By the time you descend into Half Moon Cove, the only sounds are gentle shorebreak and wind through palms. Spend the afternoon reading in the shade before catching a wooden longtail boat back around the headland at dusk."
+        ]
+    },
+    {
+        id: "blog-krabi",
+        region: "Krabi · Andaman Sea",
+        readTime: "4 min read",
+        date: "Field Dispatch · Nov 2026",
+        title: "First Light on Railay: Outrunning the Longtail Crowds",
+        imageUrl: "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=900&q=80",
+        excerpt: "Limestone karsts rise straight out of glassy turquoise water while dawn light turns Phra Nang Cave amber and still.",
+        paragraphs: [
+            "Railay peninsula sits cut off from the mainland by sheer vertical limestone cliffs, reachable only by sea. Step onto a private wooden longtail at 7:00 AM and watch tide pools appear between Tub and Chicken Islands.",
+            "Back in Bangkok on the flight home, wander down Chinatown's quiet side alleys late in the evening for charcoal-wok noodles away from the main neon strip."
+        ]
+    }
+];
+
+function renderGuestBlogs() {
+    const grid = document.getElementById('guestBlogsGrid');
+    if (!grid) return;
+
+    grid.innerHTML = GUEST_BLOG_STORIES.map(b => `
+        <article class="guest-blog-card" onclick="openGuestBlogModal('${b.id}')">
+            <img src="${b.imageUrl}" class="guest-blog-cover" alt="${b.title}">
+            <div class="guest-blog-body">
+                <div class="guest-blog-meta">${b.region} · ${b.readTime}</div>
+                <h3 class="guest-blog-title">${b.title}</h3>
+                <p class="guest-blog-excerpt">${b.excerpt}</p>
+                <span class="guest-blog-readmore">Read Dispatch ➔</span>
+            </div>
+        </article>
+    `).join('');
+}
+
+function openGuestBlogModal(blogId) {
+    const blog = GUEST_BLOG_STORIES.find(b => b.id === blogId);
+    if (!blog) return;
+
+    document.getElementById('guestBlogModalMeta').textContent = `✦ ${blog.region.toUpperCase()} · ${blog.readTime.toUpperCase()}`;
+    document.getElementById('guestBlogModalTitle').textContent = blog.title;
+    document.getElementById('guestBlogModalBody').innerHTML = `
+        <img src="${blog.imageUrl}" alt="${blog.title}" style="width:100%; height:240px; object-fit:cover; border-radius:14px; margin-bottom:18px;">
+        <div style="font-size:11px; color:var(--text-muted); margin-bottom:14px;">${blog.date}</div>
+        <div style="display:flex; flex-direction:column; gap:14px; font-size:14px; line-height:1.75; color:var(--text-secondary); margin-bottom:24px;">
+            ${blog.paragraphs.map(p => `<p style="margin:0;">${p}</p>`).join('')}
+        </div>
+        <div style="background:rgba(232,201,122,0.08); border:1px solid rgba(232,201,122,0.3); border-radius:12px; padding:16px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+            <div>
+                <div style="font-size:13px; font-weight:700; color:#fff;">Experience this route in person</div>
+                <div style="font-size:11px; color:var(--text-muted);">Sign in to unlock full itineraries, custom route builder, stays & fleet dispatch.</div>
+            </div>
+            <button type="button" class="gold-btn" style="padding:9px 18px; font-size:12px;" onclick="closeModal('guestBlogModal'); openAuthModal('login');">
+                Sign In to Explore ➔
+            </button>
+        </div>
+    `;
+    openModal('guestBlogModal');
+}
+
+function toggleGuestHeroVideo() {
+    const vid = document.getElementById('guestHeroVideo');
+    const btn = document.getElementById('guestVideoPlayBtn');
+    if (!vid || !btn) return;
+
+    if (vid.paused) {
+        vid.play().catch(() => {});
+        btn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+    } else {
+        vid.pause();
+        btn.innerHTML = '<i class="fa-solid fa-play"></i>';
+    }
+}
+
 function updateAuthUI() {
+    const guestLanding = document.getElementById('guestEditorialLanding');
+    const appShell = document.getElementById('authenticatedWorkspaceShell');
+    const aiLauncher = document.getElementById('aiSupportLauncher');
+    const aiWindow = document.getElementById('aiSupportWindow');
+    const guestVid = document.getElementById('guestHeroVideo');
+
     const headerBtn = document.getElementById('headerAuthBtn');
     const headerLabel = document.getElementById('headerAuthLabel');
     const masterLabel = document.getElementById('masterUserLabel');
@@ -6297,6 +6727,11 @@ function updateAuthUI() {
     const masterLivePassBtn = document.getElementById('btnLivePass');
 
     if (store.currentUser) {
+        if (guestLanding) guestLanding.style.display = 'none';
+        if (appShell) appShell.style.display = 'flex';
+        if (aiLauncher) aiLauncher.style.display = 'flex';
+        if (guestVid && !guestVid.paused) guestVid.pause();
+
         const shortName = store.currentUser.display_name.split(' ')[0];
         if (headerLabel) headerLabel.textContent = shortName;
         if (masterLabel) masterLabel.textContent = `${shortName} (Account)`;
@@ -6308,6 +6743,13 @@ function updateAuthUI() {
         if (heroSignInBtn) heroSignInBtn.style.display = 'none';
         if (masterLivePassBtn) masterLivePassBtn.style.display = 'inline-flex';
     } else {
+        if (guestLanding) guestLanding.style.display = 'block';
+        if (appShell) appShell.style.display = 'none';
+        if (aiLauncher) aiLauncher.style.display = 'none';
+        if (aiWindow) aiWindow.classList.remove('open');
+        if (guestVid && guestVid.paused) guestVid.play().catch(() => {});
+        renderGuestBlogs();
+
         if (headerLabel) headerLabel.textContent = 'Login';
         if (masterLabel) masterLabel.textContent = 'Login / Profile';
         if (headerBtn) {
@@ -7682,7 +8124,7 @@ window.addEventListener('DOMContentLoaded', () => {
 </script>
 
     <!-- ================= SINGLE SUPPORT AI CHATBOT WIDGET ================= -->
-    <div class="ai-support-launcher" id="aiSupportLauncher" onclick="toggleSupportChatbot()" title="Ask trip questions or request human concierge">
+    <div class="ai-support-launcher" id="aiSupportLauncher" onclick="toggleSupportChatbot()" title="Ask trip questions or request human concierge" style="display:none;">
         <span class="ai-support-pulse"></span>
         <i class="fa-solid fa-headset" style="font-size:15px;"></i>
         <span>AI Concierge</span>
